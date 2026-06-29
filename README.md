@@ -5,6 +5,20 @@ A real-time, webcam-based cyberpunk fruit-slicing game powered by Computer Visio
 ![Neon Slice AI](https://img.shields.io/badge/Status-Active-brightgreen)
 ![Tech Stack](https://img.shields.io/badge/Tech-Python%20%7C%20JavaFX%20%7C%20OpenCV%20%7C%20MediaPipe-blue)
 
+## 🎥 Demo Video
+## 🎥 Demo Video
+
+Watch the 44-second demo here: https://www.linkedin.com/posts/krishna-bajaj-199352381_ai-computervision-python-ugcPost-7475824576653008896-1Kqn/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF4zl4UB_KrBsc6IlDOjj4XpoPFvIqz8OLs
+
+The demo shows:
+- Live webcam hand tracking
+- Green MediaPipe hand landmarks
+- Open palm to start/resume
+- Fist to stop/pause
+- Two fingers to activate freeze mode
+- Index finger slash to cut fruits
+ 
+
 ## 📁 Project Structure
 
 ```text
